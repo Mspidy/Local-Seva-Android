@@ -1,0 +1,2 @@
+# LocalSeva Android
+Upload all files including .github/workflows/build.yml to a new GitHub repository. Open Actions > Build LocalSeva APK > Run workflow (or wait for push build). Download LocalSeva-APK artifact and extract LocalSeva.apk. This is a debug-signed WebView app, not a Play Store release. Payment, camera capture and OTP flows require device testing; file picker is implemented. No backend changes. Debug signing keys can differ between builds; uninstalling may be necessary for subsequent installs. For production use a persistent release signing key.
