@@ -5,7 +5,7 @@ import android.graphics.Color;
 public final class HandshakeSplash extends WebView {
  public HandshakeSplash(Context context) {
   super(context);
-  setBackgroundColor(Color.rgb(16,56,43));
+  setBackgroundColor(Color.rgb(18,58,42));
   setVerticalScrollBarEnabled(false); setHorizontalScrollBarEnabled(false);
   getSettings().setJavaScriptEnabled(false);
   getSettings().setAllowFileAccess(true);

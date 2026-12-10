@@ -3,3 +3,5 @@ Upload all files including .github/workflows/build.yml to a new GitHub repositor
 
 ## Animated startup
 Native offline handshake animation overlays the existing WebView on a fresh activity launch. The website loads underneath. The overlay fades out after page completion and a minimum 2.6 seconds, or after an 8-second fallback so slow networks cannot trap the user. Existing app ID, icon, URL and file picker are unchanged. Build using the existing GitHub Actions workflow. Android SDK/device testing is required to verify the animation and website behavior.
+
+Splash: bundled photorealistic clasp image, CSS fade/scale and branding animation. No external network required for splash. The hands are a single joined pose, not articulated motion.
