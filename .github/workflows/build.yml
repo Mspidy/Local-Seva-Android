@@ -34,7 +34,7 @@ jobs:
           gradle-version: '8.9'
 
       - name: Build LocalSeva APK
-        run: gradle assembleDebug --stacktrace
+        run: gradle assembleDebug --console=plain --info
 
       - name: Rename APK
         run: cp app/build/outputs/apk/debug/app-debug.apk LocalSeva.apk
